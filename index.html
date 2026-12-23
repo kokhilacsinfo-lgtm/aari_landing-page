@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover elegant ethnic wear, Aari embroidery and custom boutique creations at Ahalya's Boutique.">
+  <title>Ahalya's Boutique | Elegance in Every Stitch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">AHALYA'S <span>BOUTIQUE</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#collections">Collections</a>
+      <a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#enquiry">Enquire Now</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">TRADITION • CRAFT • ELEGANCE</p>
+        <h1>Elegance woven<br><em>with love.</em></h1>
+        <p>Discover timeless ethnic fashion, exquisite Aari embroidery and thoughtfully crafted designs for your most special moments.</p>
+        <a class="button" href="#collections">Explore Collections</a>
+      </div>
+      <div class="hero-note"><span>01 / 06</span><span>Made for your moments</span></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <p class="eyebrow">A LITTLE ABOUT US</p>
+      <h2>Where tradition meets<br><em>your own style.</em></h2>
+      <p class="section-copy">At Ahalya's Boutique, every detail tells a story. Explore beautiful ethnic styles and intricate handcrafted details designed to make every occasion feel special.</p>
+    </section>
+
+    <section class="collections section" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>Our collections</h2></div>
+        <p>Find the look that feels<br>uniquely you.</p>
+      </div>
+      <div class="collection-grid">
+        <article class="collection-card"><img src="images/sarees.svg" alt="Dummy editorial image for designer sarees"><h3>Designer Sarees</h3><p>Timeless drapes for every celebration</p></article>
+        <article class="collection-card"><img src="images/lehenga.svg" alt="Dummy editorial image for lehengas"><h3>Lehengas</h3><p>Statement looks for special days</p></article>
+        <article class="collection-card"><img src="images/anarkali.svg" alt="Dummy editorial image for Anarkali suits"><h3>Anarkali Suits</h3><p>Graceful silhouettes and details</p></article>
+        <article class="collection-card"><img src="images/kurtis.svg" alt="Dummy editorial image for kurtis"><h3>Designer Kurtis</h3><p>Everyday elegance, beautifully styled</p></article>
+        <article class="collection-card"><img src="images/aari-work.svg" alt="Dummy editorial image for Aari embroidery"><h3>Aari Embroidery</h3><p>Intricate hand-crafted artistry</p></article>
+        <article class="collection-card"><img src="images/blouses.svg" alt="Dummy editorial image for custom blouses"><h3>Custom Blouses</h3><p>Personalised designs made for you</p></article>
+      </div>
+    </section>
+
+    <section class="craft">
+      <div class="craft-image"><img src="images/aari-work.svg" alt="Decorative Aari embroidery sample image"></div>
+      <div class="craft-copy"><p class="eyebrow">THE BEAUTY IS IN THE DETAIL</p><h2>Crafted with care.<br><em>Worn with confidence.</em></h2><p>From thoughtful design choices to delicate embroidery details, let us help bring your outfit idea to life.</p><a class="text-link" href="#enquiry">Talk to our boutique <span>↗</span></a></div>
+    </section>
+
+    <section class="why section">
+      <p class="eyebrow">THE AHALYA'S TOUCH</p><h2>Why choose us?</h2>
+      <div class="benefits">
+        <article><span>01</span><h3>Distinctive designs</h3><p>Styles selected to celebrate your individuality.</p></article>
+        <article><span>02</span><h3>Attention to detail</h3><p>Careful finishing and beautiful craftsmanship.</p></article>
+        <article><span>03</span><h3>Personalised service</h3><p>Share your idea and explore custom options.</p></article>
+      </div>
+    </section>
+
+    <section class="enquiry-section" id="enquiry">
+      <div class="enquiry-intro"><p class="eyebrow">LET'S CREATE SOMETHING BEAUTIFUL</p><h2>Your dream outfit<br><em>starts here.</em></h2><p>Tell us what you're looking for. Our boutique team will be happy to connect with you.</p></div>
+      <form class="enquiry-form" id="leadForm">
+        <label>Your name<input name="name" type="text" placeholder="Enter your name" required></label>
+        <label>Mobile number<input name="phone" type="tel" placeholder="Enter your mobile number" pattern="[0-9+ ()-]{8,18}" required></label>
+        <label>Email address <small>(optional)</small><input name="email" type="email" placeholder="Enter your email"></label>
+        <label>I'm interested in
+          <select name="requirement" required><option value="">Choose a collection</option><option>Aari Embroidery</option><option>Custom Blouse</option><option>Bridal Collection</option><option>Sarees & Lehengas</option><option>Anarkali / Kurtis</option><option>Other Enquiry</option></select>
+        </label>
+        <label class="full">Tell us more <textarea name="message" rows="3" placeholder="Share your design idea or occasion (optional)"></textarea></label>
+        <button class="button submit-button" type="submit">Send Enquiry on WhatsApp ↗</button>
+        <p class="form-note" id="formStatus" role="status">Demo form: replace the sample WhatsApp number in script.js before publishing.</p>
+      </form>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">WE'D LOVE TO MEET YOU</p><h2>Visit our boutique</h2>
+      <div class="contact-grid">
+        <div><h3>Find us</h3><p>25, West Masi Street,<br>Madurai, Tamil Nadu – 625001</p><p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="mailto:hello@ahalyasboutique.com">hello@ahalyasboutique.com</a></p></div>
+        <div><h3>Opening hours</h3><p>Monday – Saturday<br>10:00 AM – 8:00 PM</p><p>Sunday<br>11:00 AM – 6:00 PM</p></div>
+        <div><h3>Stay connected</h3><p>Have a question about a design?<br>Call or WhatsApp us to enquire.</p><a class="text-link" href="https://wa.me/919876543210">Chat on WhatsApp ↗</a></div>
+      </div>
+      <div class="map-placeholder">MAP PREVIEW · DUMMY LOCATION<br><span>25, West Masi Street, Madurai</span></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home">AHALYA'S <span>BOUTIQUE</span></a><p>Elegance in every stitch.</p><small>© 2026 Ahalya's Boutique. Demo website. Sample contact details and images must be replaced before launch.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
